@@ -1,58 +1,20 @@
 <!DOCTYPE html>
-<html lang="en" style="background-color: black;">
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html>
 
 <head>
-    <title>Profile</title>
+    <title>
+        Workshop#HTML-FORM
+    </title>
+    <link rel="stylesheet" href="css/mycss.css" />
 </head>
 
 <body>
     <style>
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
-            background-color: black;
-            margin-left: 0.7rem;
-        }
-
-        section {
-            margin-bottom: 3rem;
-        }
-
-        header {
-            font-size: 2rem;
-            text-decoration: none;
-            color: #ffffff;
-            line-height: 1.35;
-            text-align: left;
-        }
-
-        h2 {
-            font-size: 0.95rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.08em;
-            border-bottom: 1px solid #d1d5db;
-            /* Full-width bottom line */
-            padding-bottom: 0.35rem;
-            /* Space between text and line */
-            margin-bottom: 2rem;
-            /* Space below the line */
-        }
-
         h1 {
-            font-size: 1.375rem;
-            color: #ffffff;
-        }
-
-        p,
-        a {
-            font-size: 1.125rem;
-            color: #ffffff;
-            line-height: .75;
-            text-align: left;
+            color: aqua
         }
     </style>
+<<<<<<< HEAD:resources/views/welcome.blade.php
     <header><Strong>Amornthep Tepwatee</Strong></header>
     <p>Software Engineering Student</p>
     <h2>Profile</h2>
@@ -72,8 +34,128 @@
         <h1>Languages</h1>
         <p>Thai (Native), <a href="https://cert.efset.org/7W1p6u" target="_blank" rel="noopener noreferrer">English (Proficient)</a></p>
     </section>
+=======
+    <form action="#" method="GET">
+        <table>
+            <thead>
+                <tr>
+                    <th>
+                        Column 1
+                    </th>
+                    <th>
+                        Column 2
+                    </th>
+                </tr>
+            </thead>
+            <tr>
+                <td>
+                    ชื่อ
+                </td>
+                <td>
+                    <input type="text" id="name">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    สกุล
+                </td>
+                <td>
+                    <input type="text" id="family name">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    วัน/เดือน/ปีเกิด
+                </td>
+                <td>
+                    <input type="date" id="date">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    อายุ
+                </td>
+                <td>
+                    <input type="number" id="age">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    เพศ
+                </td>
+                <td>
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label for="male">ชาย</label><br>
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">หญิง</label><br>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    รูป
+                </td>
+                <td>
+                    <input type="file" id="myfile" name="myfile">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    ที่อยู่
+                </td>
+                <td>
+                    <textarea rows="4" cols="40"></textarea>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    สีที่ชอบ
+                </td>
+                <td>
+                    <input type="color">
+                    <select id="favorite color" name="color" size="1">
+
+                        <option value="red">สีแดง</option>
+                        <option value="green">สีเขียว</option>
+                        <option value="blue">สีฟ้า</option>
+                        <option value="yellow">สีเหลือง</option>
+
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    แนวเพลงที่ชอบ
+                </td>
+                <td>
+                    <input type="radio" name="favorite songs" value="life">
+                    <label for="male">เพื่อชีวิต</label><br>
+                    <input type="radio" name="favorite songs" value="urban">
+                    <label for="female">ลูกทุ่ง</label><br>
+                    <input type="radio" name="favorite songs" value="other">
+                    <label for="female">อื่นๆ</label><br>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <input type="checkbox" name="accept" value="accept">
+                    <label for="accept">ยินยอม ให้เก็บข้อมูล</label><br>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <button type="reset">Reset</button>
+                </td>
+                <td>
+                    <button type="submit">Submit</button><br>
+
+                </td>
+            </tr>
+>>>>>>> 436e93d (form):68160373/resources/views/welcome.blade.php
 
 
+        </table>
+    </form>
 </body>
 
 </html>
