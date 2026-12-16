@@ -70,11 +70,8 @@
     </section>
     <section>
         <h1>Languages</h1>
-        <p>Thai (Native), <a href="https://cert.efset.org/7W1p6u" target="_blank" rel="noopener noreferrer">English (C2
-                Proficient)</a></p>
+        <p>Thai (Native), <a href="https://cert.efset.org/7W1p6u" target="_blank" rel="noopener noreferrer">English (Proficient)</a></p>
     </section>
-
-
 </body>
 
 </html>

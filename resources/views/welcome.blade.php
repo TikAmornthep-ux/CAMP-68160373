@@ -10,31 +10,22 @@
 
 <body>
     <style>
-        h1 {
+        h1 ,p, td{
             color: aqua
         }
+        body {
+            width: 100%;
+            align-content: center;
+            background-color: grey;
+            color: white;
+        }
     </style>
-<<<<<<< HEAD:resources/views/welcome.blade.php
-    <header><Strong>Amornthep Tepwatee</Strong></header>
-    <p>Software Engineering Student</p>
-    <h2>Profile</h2>
-    <section>
-        <h1>Bachelor of Science Program Department of Software Engineering</h1>
-        <p>Burapha University, Bangsaen <strong>·</strong> Year 2 | GPA: <strong>3.8</strong> / 4</p>
-    </section>
-    <section>
-        <h1>Contact Information</h1>
-        <p>68160373@go.buu.ac.th</p>
-    </section>
-    <section>
-        <h1>Skills</h1>
-        <p>Programming, Problem Solving</p>
-    </section>
-    <section>
-        <h1>Languages</h1>
-        <p>Thai (Native), <a href="https://cert.efset.org/7W1p6u" target="_blank" rel="noopener noreferrer">English (Proficient)</a></p>
-    </section>
-=======
+    <p>
+        123
+    </p>
+    <h1 text-align="right">
+        Workshop#HTML-FORM
+    </h1>
     <form action="#" method="GET">
         <table>
             <thead>
@@ -151,7 +142,6 @@
 
                 </td>
             </tr>
->>>>>>> 436e93d (form):68160373/resources/views/welcome.blade.php
 
 
         </table>
