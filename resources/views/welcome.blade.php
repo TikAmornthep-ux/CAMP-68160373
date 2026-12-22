@@ -2,27 +2,51 @@
 <html>
 
 <head>
-    <title>
-        Workshop#HTML-FORM
-    </title>
+    <title>Workshop#HTML-FORM</title>
     <link rel="stylesheet" href="css/mycss.css" />
+
+    <!-- 1. Put Google Fonts <link> tags here in <head> -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kodchasan:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&family=Sarabun:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800&display=swap" rel="stylesheet">
+
+    <style>
+        /* Fixed '-' to '*' */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            /* 2. Apply the font here */
+            font-family: "Sarabun", sans-serif;
+            margin: 0;
+            min-height: 100vh;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background-color: grey;
+            color: white;
+        }
+
+        h1, p, td {
+            color: aqua;
+        }
+    </style>
 </head>
 
 <body>
     <style>
-        h1 ,p, td{
-            color: aqua
-        }
-        body {
-            width: 100%;
-            align-content: center;
-            background-color: grey;
-            color: white;
-        }
+        form {
+    background-color: rgba(30, 30, 30, 0.85); /* Dark semi-transparent card */
+    padding: 30px;
+    border-radius: 16px;                      /* Rounded corners */
+    border: 1px solid rgba(0, 255, 255, 0.4); /* Subtle aqua border */
+    box-shadow: 0 0 25px rgba(0, 255, 255, 0.25); /* Aqua halo glow around the form */
+    backdrop-filter: blur(8px);               /* Frosted glass effect */
+}
     </style>
-    <p>
-        123
-    </p>
     <h1 text-align="right">
         Workshop#HTML-FORM
     </h1>
@@ -31,10 +55,10 @@
             <thead>
                 <tr>
                     <th>
-                        Column 1
+                        ข้อมูลส่วนตัว
                     </th>
                     <th>
-                        Column 2
+                        กรอกข้อมูลส่วนตัวของคุณ
                     </th>
                 </tr>
             </thead>
@@ -103,12 +127,11 @@
                     สีที่ชอบ
                 </td>
                 <td>
-                    <input type="color">
                     <select id="favorite color" name="color" size="1">
 
+                        <option value="blue">สีฟ้า</option>
                         <option value="red">สีแดง</option>
                         <option value="green">สีเขียว</option>
-                        <option value="blue">สีฟ้า</option>
                         <option value="yellow">สีเหลือง</option>
 
                     </select>

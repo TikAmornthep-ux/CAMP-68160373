@@ -4,3 +4,15 @@
 h1{
     color: gold;
 }
+body {
+    margin: 0;
+    background-color: grey;
+    color: white;
+    text-align: center;
+    
+}
+
+table {
+    margin: 0 auto;
+    text-align: left;
+}
